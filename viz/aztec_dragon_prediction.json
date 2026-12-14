@@ -1,0 +1,20 @@
+{
+  "mesh": "F:/STUDIO.COMPUTE/mesh2nurbs/Test_meshes/Aztec_Dragon.stl",
+  "yaw_deg": -90.0,
+  "scale": 1.75733384409117,
+  "size_m": [
+    1.391,
+    1.72,
+    1.4
+  ],
+  "vertices": 973571,
+  "cp_percentiles_1_50_99": [
+    -0.516,
+    -0.24,
+    0.084
+  ],
+  "mean_cp_facing_wind": -0.23436041176319122,
+  "mean_cp_facing_away": -0.2266065627336502,
+  "mean_cp_side_on": -0.24121618270874023,
+  "seconds": 131.8
+}

@@ -1,0 +1,221 @@
+5816 train cars, 100 val cars, 727 steps per epoch, 50 epochs, encoder 28.5M + decoder 31.9M parameters
+  epoch 1 step 100/727: loss p 0.8452 wss 0.9410 | 2.65 s/step | GPU peak 6.4 GB
+  epoch 1 step 200/727: loss p 0.7361 wss 0.8875 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 1 step 300/727: loss p 0.6436 wss 0.8173 | 2.58 s/step | GPU peak 6.4 GB
+  epoch 1 step 400/727: loss p 0.5656 wss 0.7482 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 1 step 500/727: loss p 0.5067 wss 0.6899 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 1 step 600/727: loss p 0.4634 wss 0.6432 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 1 step 700/727: loss p 0.4300 wss 0.6040 | 2.55 s/step | GPU peak 6.4 GB
+epoch 1/50: train loss p 0.4216 wss 0.5940 | val rel L2 pressure 35.18% wss 49.66% | 1857+83 s | best
+  epoch 2 step 100/727: loss p 0.1978 wss 0.3280 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 2 step 200/727: loss p 0.1905 wss 0.3175 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 2 step 300/727: loss p 0.1844 wss 0.3057 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 2 step 400/727: loss p 0.1792 wss 0.2940 | 2.55 s/step | GPU peak 6.4 GB
+  epoch 2 step 500/727: loss p 0.1749 wss 0.2864 | 2.55 s/step | GPU peak 6.4 GB
+  epoch 2 step 600/727: loss p 0.1705 wss 0.2779 | 2.55 s/step | GPU peak 6.4 GB
+  epoch 2 step 700/727: loss p 0.1663 wss 0.2707 | 2.55 s/step | GPU peak 6.4 GB
+epoch 2/50: train loss p 0.1653 wss 0.2689 | val rel L2 pressure 28.20% wss 40.04% | 1857+81 s | best
+  epoch 3 step 100/727: loss p 0.1417 wss 0.2174 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 3 step 200/727: loss p 0.1394 wss 0.2139 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 3 step 300/727: loss p 0.1370 wss 0.2114 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 3 step 400/727: loss p 0.1334 wss 0.2095 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 3 step 500/727: loss p 0.1305 wss 0.2066 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 3 step 600/727: loss p 0.1277 wss 0.2029 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 3 step 700/727: loss p 0.1259 wss 0.1994 | 2.55 s/step | GPU peak 6.4 GB
+epoch 3/50: train loss p 0.1253 wss 0.1984 | val rel L2 pressure 24.22% wss 34.80% | 1856+81 s | best
+  epoch 4 step 100/727: loss p 0.1077 wss 0.1760 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 4 step 200/727: loss p 0.1048 wss 0.1731 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 4 step 300/727: loss p 0.1024 wss 0.1691 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 4 step 400/727: loss p 0.1024 wss 0.1671 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 4 step 500/727: loss p 0.0999 wss 0.1640 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 4 step 600/727: loss p 0.0995 wss 0.1624 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 4 step 700/727: loss p 0.0982 wss 0.1609 | 2.56 s/step | GPU peak 6.4 GB
+epoch 4/50: train loss p 0.0983 wss 0.1604 | val rel L2 pressure 24.33% wss 31.86% | 1859+81 s | best
+  epoch 5 step 100/727: loss p 0.0853 wss 0.1405 | 2.62 s/step | GPU peak 6.4 GB
+  epoch 5 step 200/727: loss p 0.0858 wss 0.1401 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 5 step 300/727: loss p 0.0871 wss 0.1413 | 2.58 s/step | GPU peak 6.4 GB
+  epoch 5 step 400/727: loss p 0.0869 wss 0.1411 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 5 step 500/727: loss p 0.0859 wss 0.1404 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 5 step 600/727: loss p 0.0846 wss 0.1399 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 5 step 700/727: loss p 0.0847 wss 0.1394 | 2.56 s/step | GPU peak 6.4 GB
+epoch 5/50: train loss p 0.0848 wss 0.1394 | val rel L2 pressure 21.34% wss 29.49% | 1863+81 s | best
+  epoch 6 step 100/727: loss p 0.0800 wss 0.1326 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 6 step 200/727: loss p 0.0774 wss 0.1300 | 2.58 s/step | GPU peak 6.4 GB
+  epoch 6 step 300/727: loss p 0.0773 wss 0.1297 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 6 step 400/727: loss p 0.0769 wss 0.1299 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 6 step 500/727: loss p 0.0770 wss 0.1296 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 6 step 600/727: loss p 0.0772 wss 0.1294 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 6 step 700/727: loss p 0.0764 wss 0.1283 | 2.56 s/step | GPU peak 6.4 GB
+epoch 6/50: train loss p 0.0763 wss 0.1284 | val rel L2 pressure 20.27% wss 28.41% | 1860+81 s | best
+  epoch 7 step 100/727: loss p 0.0725 wss 0.1241 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 7 step 200/727: loss p 0.0761 wss 0.1252 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 7 step 300/727: loss p 0.0727 wss 0.1220 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 7 step 400/727: loss p 0.0716 wss 0.1216 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 7 step 500/727: loss p 0.0718 wss 0.1214 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 7 step 600/727: loss p 0.0717 wss 0.1208 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 7 step 700/727: loss p 0.0705 wss 0.1200 | 2.56 s/step | GPU peak 6.4 GB
+epoch 7/50: train loss p 0.0705 wss 0.1201 | val rel L2 pressure 19.67% wss 27.67% | 1860+81 s | best
+  epoch 8 step 100/727: loss p 0.0636 wss 0.1131 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 8 step 200/727: loss p 0.0668 wss 0.1150 | 2.58 s/step | GPU peak 6.4 GB
+  epoch 8 step 300/727: loss p 0.0675 wss 0.1164 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 8 step 400/727: loss p 0.0677 wss 0.1178 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 8 step 500/727: loss p 0.0666 wss 0.1165 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 8 step 600/727: loss p 0.0671 wss 0.1162 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 8 step 700/727: loss p 0.0667 wss 0.1159 | 2.56 s/step | GPU peak 6.4 GB
+epoch 8/50: train loss p 0.0669 wss 0.1160 | val rel L2 pressure 18.95% wss 27.01% | 1860+81 s | best
+  epoch 9 step 100/727: loss p 0.0630 wss 0.1155 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 9 step 200/727: loss p 0.0624 wss 0.1139 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 9 step 300/727: loss p 0.0632 wss 0.1126 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 9 step 400/727: loss p 0.0626 wss 0.1116 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 9 step 500/727: loss p 0.0630 wss 0.1122 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 9 step 600/727: loss p 0.0624 wss 0.1112 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 9 step 700/727: loss p 0.0622 wss 0.1103 | 2.56 s/step | GPU peak 6.4 GB
+epoch 9/50: train loss p 0.0621 wss 0.1100 | val rel L2 pressure 18.15% wss 26.38% | 1860+81 s | best
+  epoch 10 step 100/727: loss p 0.0635 wss 0.1067 | 2.60 s/step | GPU peak 6.4 GB
+  epoch 10 step 200/727: loss p 0.0639 wss 0.1088 | 2.58 s/step | GPU peak 6.4 GB
+  epoch 10 step 300/727: loss p 0.0624 wss 0.1073 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 10 step 400/727: loss p 0.0623 wss 0.1071 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 10 step 500/727: loss p 0.0620 wss 0.1065 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 10 step 600/727: loss p 0.0609 wss 0.1056 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 10 step 700/727: loss p 0.0600 wss 0.1047 | 2.56 s/step | GPU peak 6.4 GB
+epoch 10/50: train loss p 0.0599 wss 0.1047 | val rel L2 pressure 17.72% wss 25.76% | 1861+81 s | best
+  epoch 11 step 100/727: loss p 0.0543 wss 0.0995 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 11 step 200/727: loss p 0.0590 wss 0.1026 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 11 step 300/727: loss p 0.0577 wss 0.1022 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 11 step 400/727: loss p 0.0569 wss 0.1010 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 11 step 500/727: loss p 0.0583 wss 0.1022 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 11 step 600/727: loss p 0.0575 wss 0.1016 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 11 step 700/727: loss p 0.0567 wss 0.1010 | 2.56 s/step | GPU peak 6.4 GB
+epoch 11/50: train loss p 0.0568 wss 0.1010 | val rel L2 pressure 17.76% wss 25.74% | 1859+81 s
+  epoch 12 step 100/727: loss p 0.0587 wss 0.0981 | 2.61 s/step | GPU peak 6.4 GB
+  epoch 12 step 200/727: loss p 0.0584 wss 0.0996 | 2.58 s/step | GPU peak 6.4 GB
+  epoch 12 step 300/727: loss p 0.0572 wss 0.1002 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 12 step 400/727: loss p 0.0563 wss 0.0994 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 12 step 500/727: loss p 0.0570 wss 0.1003 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 12 step 600/727: loss p 0.0572 wss 0.1002 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 12 step 700/727: loss p 0.0563 wss 0.0994 | 2.56 s/step | GPU peak 6.4 GB
+epoch 12/50: train loss p 0.0561 wss 0.0992 | val rel L2 pressure 16.94% wss 25.03% | 1863+81 s | best
+  epoch 13 step 100/727: loss p 0.0559 wss 0.0981 | 2.62 s/step | GPU peak 6.4 GB
+  epoch 13 step 200/727: loss p 0.0528 wss 0.0955 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 13 step 300/727: loss p 0.0530 wss 0.0956 | 2.58 s/step | GPU peak 6.4 GB
+  epoch 13 step 400/727: loss p 0.0524 wss 0.0956 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 13 step 500/727: loss p 0.0521 wss 0.0950 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 13 step 600/727: loss p 0.0517 wss 0.0960 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 13 step 700/727: loss p 0.0513 wss 0.0957 | 2.56 s/step | GPU peak 6.4 GB
+epoch 13/50: train loss p 0.0512 wss 0.0956 | val rel L2 pressure 17.10% wss 25.08% | 1859+81 s
+  epoch 14 step 100/727: loss p 0.0490 wss 0.0911 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 14 step 200/727: loss p 0.0505 wss 0.0939 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 14 step 300/727: loss p 0.0498 wss 0.0924 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 14 step 400/727: loss p 0.0511 wss 0.0937 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 14 step 500/727: loss p 0.0510 wss 0.0937 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 14 step 600/727: loss p 0.0514 wss 0.0938 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 14 step 700/727: loss p 0.0521 wss 0.0942 | 2.56 s/step | GPU peak 6.4 GB
+epoch 14/50: train loss p 0.0520 wss 0.0944 | val rel L2 pressure 16.78% wss 24.77% | 1860+82 s | best
+  epoch 15 step 100/727: loss p 0.0464 wss 0.0937 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 15 step 200/727: loss p 0.0485 wss 0.0922 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 15 step 300/727: loss p 0.0504 wss 0.0938 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 15 step 400/727: loss p 0.0502 wss 0.0930 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 15 step 500/727: loss p 0.0500 wss 0.0927 | 2.55 s/step | GPU peak 6.4 GB
+  epoch 15 step 600/727: loss p 0.0513 wss 0.0935 | 2.55 s/step | GPU peak 6.4 GB
+  epoch 15 step 700/727: loss p 0.0509 wss 0.0931 | 2.55 s/step | GPU peak 6.4 GB
+epoch 15/50: train loss p 0.0506 wss 0.0929 | val rel L2 pressure 16.60% wss 24.52% | 1854+81 s | best
+  epoch 16 step 100/727: loss p 0.0532 wss 0.0922 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 16 step 200/727: loss p 0.0486 wss 0.0922 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 16 step 300/727: loss p 0.0486 wss 0.0920 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 16 step 400/727: loss p 0.0479 wss 0.0914 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 16 step 500/727: loss p 0.0487 wss 0.0921 | 2.55 s/step | GPU peak 6.4 GB
+  epoch 16 step 600/727: loss p 0.0485 wss 0.0915 | 2.55 s/step | GPU peak 6.4 GB
+  epoch 16 step 700/727: loss p 0.0492 wss 0.0918 | 2.55 s/step | GPU peak 6.4 GB
+epoch 16/50: train loss p 0.0493 wss 0.0916 | val rel L2 pressure 16.44% wss 24.32% | 1855+81 s | best
+  epoch 17 step 100/727: loss p 0.0463 wss 0.0897 | 2.59 s/step | GPU peak 6.4 GB
+  epoch 17 step 200/727: loss p 0.0477 wss 0.0913 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 17 step 300/727: loss p 0.0507 wss 0.0920 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 17 step 400/727: loss p 0.0493 wss 0.0904 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 17 step 500/727: loss p 0.0488 wss 0.0901 | 2.55 s/step | GPU peak 6.4 GB
+  epoch 17 step 600/727: loss p 0.0482 wss 0.0907 | 2.55 s/step | GPU peak 6.4 GB
+  epoch 17 step 700/727: loss p 0.0480 wss 0.0901 | 2.55 s/step | GPU peak 6.4 GB
+epoch 17/50: train loss p 0.0481 wss 0.0900 | val rel L2 pressure 16.44% wss 24.32% | 1858+84 s | best
+  epoch 18 step 100/727: loss p 0.0448 wss 0.0871 | 2.60 s/step | GPU peak 6.4 GB
+  epoch 18 step 200/727: loss p 0.0480 wss 0.0883 | 2.57 s/step | GPU peak 6.4 GB
+  epoch 18 step 300/727: loss p 0.0481 wss 0.0874 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 18 step 400/727: loss p 0.0487 wss 0.0889 | 2.56 s/step | GPU peak 6.4 GB
+  epoch 18 step 500/727: loss p 0.0475 wss 0.0878 | 2.56 s/step | GPU peak 6.4 GB
+resumed after epoch 17
+5816 train cars, 100 val cars, 727 steps per epoch, 50 epochs, encoder 28.5M + decoder 31.9M parameters
+  epoch 18 step 100/727: loss p 0.0477 wss 0.0864 | 2.67 s/step | GPU peak 6.7 GB
+  epoch 18 step 200/727: loss p 0.0458 wss 0.0870 | 2.66 s/step | GPU peak 6.7 GB
+  epoch 18 step 300/727: loss p 0.0482 wss 0.0891 | 2.67 s/step | GPU peak 6.7 GB
+  epoch 18 step 400/727: loss p 0.0472 wss 0.0888 | 2.74 s/step | GPU peak 6.7 GB
+  epoch 18 step 500/727: loss p 0.0469 wss 0.0886 | 2.78 s/step | GPU peak 6.7 GB
+  epoch 18 step 600/727: loss p 0.0466 wss 0.0883 | 2.80 s/step | GPU peak 6.7 GB
+  epoch 18 step 700/727: loss p 0.0473 wss 0.0884 | 2.82 s/step | GPU peak 6.7 GB
+epoch 18/50: train loss p 0.0472 wss 0.0883 | val rel L2 pressure 16.16% wss 23.94% | 2048+88 s | best
+  epoch 19 step 100/727: loss p 0.0471 wss 0.0850 | 2.76 s/step | GPU peak 6.7 GB
+  epoch 19 step 200/727: loss p 0.0450 wss 0.0855 | 2.80 s/step | GPU peak 6.7 GB
+  epoch 19 step 300/727: loss p 0.0443 wss 0.0856 | 2.82 s/step | GPU peak 6.7 GB
+  epoch 19 step 400/727: loss p 0.0446 wss 0.0853 | 2.84 s/step | GPU peak 6.7 GB
+  epoch 19 step 500/727: loss p 0.0460 wss 0.0869 | 2.84 s/step | GPU peak 6.7 GB
+  epoch 19 step 600/727: loss p 0.0459 wss 0.0869 | 2.85 s/step | GPU peak 6.7 GB
+  epoch 19 step 700/727: loss p 0.0463 wss 0.0873 | 2.85 s/step | GPU peak 6.7 GB
+epoch 19/50: train loss p 0.0462 wss 0.0874 | val rel L2 pressure 16.13% wss 24.00% | 2074+88 s
+  epoch 20 step 100/727: loss p 0.0471 wss 0.0871 | 2.79 s/step | GPU peak 6.7 GB
+  epoch 20 step 200/727: loss p 0.0459 wss 0.0867 | 2.82 s/step | GPU peak 6.7 GB
+  epoch 20 step 300/727: loss p 0.0461 wss 0.0866 | 2.85 s/step | GPU peak 6.7 GB
+  epoch 20 step 400/727: loss p 0.0463 wss 0.0874 | 2.86 s/step | GPU peak 6.7 GB
+  epoch 20 step 500/727: loss p 0.0470 wss 0.0873 | 2.87 s/step | GPU peak 6.7 GB
+  epoch 20 step 600/727: loss p 0.0466 wss 0.0869 | 2.87 s/step | GPU peak 6.7 GB
+  epoch 20 step 700/727: loss p 0.0462 wss 0.0869 | 2.88 s/step | GPU peak 6.7 GB
+epoch 20/50: train loss p 0.0461 wss 0.0867 | val rel L2 pressure 15.74% wss 23.64% | 2091+87 s | best
+  epoch 21 step 100/727: loss p 0.0405 wss 0.0843 | 2.84 s/step | GPU peak 6.7 GB
+  epoch 21 step 200/727: loss p 0.0421 wss 0.0847 | 2.88 s/step | GPU peak 6.7 GB
+  epoch 21 step 300/727: loss p 0.0426 wss 0.0847 | 2.92 s/step | GPU peak 6.7 GB
+  epoch 21 step 400/727: loss p 0.0438 wss 0.0860 | 2.92 s/step | GPU peak 6.7 GB
+  epoch 21 step 500/727: loss p 0.0440 wss 0.0854 | 2.91 s/step | GPU peak 6.7 GB
+  epoch 21 step 600/727: loss p 0.0446 wss 0.0855 | 2.91 s/step | GPU peak 6.7 GB
+  epoch 21 step 700/727: loss p 0.0451 wss 0.0857 | 2.91 s/step | GPU peak 6.7 GB
+epoch 21/50: train loss p 0.0454 wss 0.0858 | val rel L2 pressure 15.74% wss 23.45% | 2114+88 s | best
+  epoch 22 step 100/727: loss p 0.0416 wss 0.0814 | 2.77 s/step | GPU peak 6.7 GB
+  epoch 22 step 200/727: loss p 0.0421 wss 0.0819 | 2.83 s/step | GPU peak 6.7 GB
+  epoch 22 step 300/727: loss p 0.0432 wss 0.0831 | 2.88 s/step | GPU peak 6.7 GB
+resumed after epoch 21
+5816 train cars, 100 val cars, 727 steps per epoch, 50 epochs, encoder 28.5M + decoder 31.9M parameters
+  epoch 22 step 100/727: loss p 0.0424 wss 0.0831 | 2.63 s/step | GPU peak 6.7 GB
+  epoch 22 step 200/727: loss p 0.0427 wss 0.0836 | 2.58 s/step | GPU peak 6.7 GB
+  epoch 22 step 300/727: loss p 0.0448 wss 0.0847 | 2.57 s/step | GPU peak 6.7 GB
+  epoch 22 step 400/727: loss p 0.0446 wss 0.0845 | 2.56 s/step | GPU peak 6.7 GB
+  epoch 22 step 500/727: loss p 0.0451 wss 0.0845 | 2.56 s/step | GPU peak 6.7 GB
+  epoch 22 step 600/727: loss p 0.0446 wss 0.0843 | 2.55 s/step | GPU peak 6.7 GB
+  epoch 22 step 700/727: loss p 0.0444 wss 0.0843 | 2.55 s/step | GPU peak 6.7 GB
+epoch 22/50: train loss p 0.0444 wss 0.0842 | val rel L2 pressure 15.83% wss 23.61% | 1855+81 s
+  epoch 23 step 100/727: loss p 0.0408 wss 0.0808 | 2.58 s/step | GPU peak 6.7 GB
+  epoch 23 step 200/727: loss p 0.0410 wss 0.0811 | 2.56 s/step | GPU peak 6.7 GB
+  epoch 23 step 300/727: loss p 0.0419 wss 0.0816 | 2.55 s/step | GPU peak 6.7 GB
+  epoch 23 step 400/727: loss p 0.0415 wss 0.0812 | 2.55 s/step | GPU peak 6.7 GB
+  epoch 23 step 500/727: loss p 0.0425 wss 0.0827 | 2.55 s/step | GPU peak 6.7 GB
+  epoch 23 step 600/727: loss p 0.0423 wss 0.0827 | 2.55 s/step | GPU peak 6.7 GB
+  epoch 23 step 700/727: loss p 0.0430 wss 0.0831 | 2.55 s/step | GPU peak 6.7 GB
+epoch 23/50: train loss p 0.0431 wss 0.0831 | val rel L2 pressure 15.63% wss 23.52% | 1850+81 s | best
+  epoch 24 step 100/727: loss p 0.0462 wss 0.0841 | 2.58 s/step | GPU peak 6.7 GB
+  epoch 24 step 200/727: loss p 0.0453 wss 0.0839 | 2.56 s/step | GPU peak 6.7 GB
+  epoch 24 step 300/727: loss p 0.0439 wss 0.0830 | 2.55 s/step | GPU peak 6.7 GB
+resumed after epoch 23
+5816 train cars, 100 val cars, 727 steps per epoch, 50 epochs, encoder 28.5M + decoder 31.9M parameters
+  epoch 24 step 100/727: loss p 0.0410 wss 0.0818 | 2.64 s/step | GPU peak 6.7 GB
+  epoch 24 step 200/727: loss p 0.0408 wss 0.0823 | 2.59 s/step | GPU peak 6.7 GB
+  epoch 24 step 300/727: loss p 0.0426 wss 0.0836 | 2.57 s/step | GPU peak 6.7 GB
+  epoch 24 step 400/727: loss p 0.0422 wss 0.0829 | 2.57 s/step | GPU peak 6.7 GB
+  epoch 24 step 500/727: loss p 0.0427 wss 0.0831 | 2.57 s/step | GPU peak 6.7 GB
+  epoch 24 step 600/727: loss p 0.0426 wss 0.0827 | 2.58 s/step | GPU peak 6.7 GB
+  epoch 24 step 700/727: loss p 0.0435 wss 0.0833 | 2.58 s/step | GPU peak 6.7 GB
+epoch 24/50: train loss p 0.0434 wss 0.0831 | val rel L2 pressure 15.54% wss 23.27% | 1872+81 s | best
+  epoch 25 step 100/727: loss p 0.0423 wss 0.0808 | 2.58 s/step | GPU peak 6.7 GB
+  epoch 25 step 200/727: loss p 0.0407 wss 0.0800 | 2.56 s/step | GPU peak 6.7 GB
+  epoch 25 step 300/727: loss p 0.0413 wss 0.0804 | 2.56 s/step | GPU peak 6.7 GB
+  epoch 25 step 400/727: loss p 0.0413 wss 0.0801 | 2.56 s/step | GPU peak 6.7 GB
+  epoch 25 step 500/727: loss p 0.0425 wss 0.0813 | 2.55 s/step | GPU peak 6.7 GB
+  epoch 25 step 600/727: loss p 0.0423 wss 0.0814 | 2.56 s/step | GPU peak 6.7 GB
+  epoch 25 step 700/727: loss p 0.0427 wss 0.0818 | 2.57 s/step | GPU peak 6.7 GB
+epoch 25/50: train loss p 0.0426 wss 0.0819 | val rel L2 pressure 15.37% wss 23.20% | 1870+91 s | best
+  epoch 26 step 100/727: loss p 0.0427 wss 0.0818 | 2.68 s/step | GPU peak 6.7 GB
+  epoch 26 step 200/727: loss p 0.0470 wss 0.0831 | 2.65 s/step | GPU peak 6.7 GB
+  epoch 26 step 300/727: loss p 0.0442 wss 0.0819 | 2.63 s/step | GPU peak 6.7 GB

@@ -1,0 +1,74 @@
+{
+  "fields": {
+    "points": "float32 (N,3) metres; x along the car (front at small x), y across, z up, ground at z = 0",
+    "pressure": "float32 (N,) kinematic pressure p/rho in m2/s2, relative to free stream",
+    "wall_shear_stress": "float32 (N,3) kinematic, m2/s2; OpenFOAM sign: stress on the fluid, so the friction force on the car is -sum(tau * face area)",
+    "faces / face_sizes": "int32 flat corner list / uint8 corner counts; corner order gives outward normals (right-hand rule)"
+  },
+  "flow": {
+    "speed_m_s": 30.0,
+    "direction": "+x (head-on)",
+    "q_kinematic": 450.0,
+    "coefficients": "Cp = pressure / q, Cf = wall_shear_stress / q"
+  },
+  "cleaning": {
+    "version": 1,
+    "wss_sign_fix": "cars with wss_y_flipped = 1 (mirrored half-car simulations): tau_y was negated where y > 0; negate it again to get the original DrivAerNet++ labels",
+    "faces": "rewound outward for all cars",
+    "pressure": "unchanged (mirror-tip spikes kept)"
+  },
+  "normalization_train_split": {
+    "cars": 5816,
+    "points": 2624298136,
+    "Cp": {
+      "mean": -0.20757741652886286,
+      "std": 0.2684154637183579
+    },
+    "Cf_x": {
+      "mean": -0.0014925543248307778,
+      "std": 0.0018220903612313777
+    },
+    "Cf_y": {
+      "mean": 2.396809460542361e-06,
+      "std": 0.0010055699332498422
+    },
+    "Cf_z": {
+      "mean": -0.00018808431318394504,
+      "std": 0.0017356775457309816
+    }
+  },
+  "leaderboard_normalization": {
+    "note": "used by DrivAerNet++ / GAOT for MSE and MAE on z-scored raw fields; WSS values were computed on the original (uncorrected) labels",
+    "pressure": {
+      "mean": -93.4105,
+      "std": 120.7879
+    },
+    "wss": {
+      "mean": [
+        -0.6717,
+        0.0364,
+        -0.0846
+      ],
+      "std": [
+        0.8199,
+        0.451,
+        0.7811
+      ]
+    }
+  },
+  "splits": {
+    "train": 5816,
+    "val": 1148,
+    "test": 1154,
+    "unassigned": 10
+  },
+  "official_ids_missing_here": [
+    "E_S_WWC_WM_485",
+    "F_D_WM_WW_0978",
+    "F_D_WM_WW_3641"
+  ],
+  "sim_types": {
+    "mirrored_half": 4164,
+    "full": 3964
+  }
+}

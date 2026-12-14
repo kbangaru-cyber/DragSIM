@@ -1,0 +1,20 @@
+{
+  "best_epoch": 48,
+  "test_cars": 1154,
+  "all": {
+    "rel_l2_pressure": 0.1492013807894349,
+    "rel_l2_wss": 0.22969490635746273,
+    "rel_l2_wss_magnitude": 0.194512469038703
+  },
+  "full_car_sims": {
+    "rel_l2_pressure": 0.1495208607125683,
+    "rel_l2_wss": 0.23550741186662882,
+    "rel_l2_wss_magnitude": 0.1987525908386006
+  },
+  "mirrored_half_sims": {
+    "rel_l2_pressure": 0.1488613261306435,
+    "rel_l2_wss": 0.22350807133428952,
+    "rel_l2_wss_magnitude": 0.18999928036081556
+  },
+  "seconds": 543
+}

@@ -1,0 +1,43 @@
+{
+  "num_points": 204800,
+  "num_tokens": 2048,
+  "frame": "yup",
+  "frame_matrix": [
+    [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      -1.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "center": [
+    1.5263450145721436,
+    0.0,
+    0.88093501329422
+  ],
+  "scale": 0.3547734597792734,
+  "global_min": [
+    -1.151419997215271,
+    -1.1943000555038452,
+    0.0
+  ],
+  "global_max": [
+    4.204110145568848,
+    1.1943000555038452,
+    1.76187002658844
+  ],
+  "fps_seed": 0,
+  "dtype": "float16",
+  "weights": "F:/STUDIO.COMPUTE/Physics_informed_GD/pretrained_weights/TripoSG",
+  "transform": "box = ((xyz - center) * scale) @ frame_matrix.T",
+  "sampling": "area-weighted points on fan-triangulated faces, outward face normals, seed = crc32(car_id)"
+}

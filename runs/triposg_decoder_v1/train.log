@@ -1,0 +1,52 @@
+5816 train cars, 100 val cars, 727 steps per epoch, 50 epochs, 31.9M parameters
+epoch 1/50: train loss p 0.4186 wss 0.5896 | val rel L2 pressure 35.95% wss 49.53% | 419+44 s | best
+epoch 2/50: train loss p 0.1646 wss 0.2718 | val rel L2 pressure 28.70% wss 40.51% | 405+44 s | best
+epoch 3/50: train loss p 0.1242 wss 0.1992 | val rel L2 pressure 25.19% wss 35.33% | 406+44 s | best
+epoch 4/50: train loss p 0.1002 wss 0.1632 | val rel L2 pressure 22.23% wss 31.75% | 409+44 s | best
+epoch 5/50: train loss p 0.0860 wss 0.1430 | val rel L2 pressure 20.85% wss 29.74% | 407+44 s | best
+epoch 6/50: train loss p 0.0770 wss 0.1313 | val rel L2 pressure 20.71% wss 29.24% | 407+44 s | best
+epoch 7/50: train loss p 0.0727 wss 0.1239 | val rel L2 pressure 20.74% wss 28.93% | 409+44 s | best
+epoch 8/50: train loss p 0.0691 wss 0.1182 | val rel L2 pressure 19.25% wss 27.52% | 408+44 s | best
+epoch 9/50: train loss p 0.0652 wss 0.1117 | val rel L2 pressure 19.13% wss 27.05% | 406+44 s | best
+epoch 10/50: train loss p 0.0611 wss 0.1093 | val rel L2 pressure 18.29% wss 26.49% | 407+45 s | best
+epoch 11/50: train loss p 0.0582 wss 0.1056 | val rel L2 pressure 18.25% wss 26.47% | 406+43 s | best
+epoch 12/50: train loss p 0.0562 wss 0.1030 | val rel L2 pressure 17.82% wss 25.85% | 405+44 s | best
+epoch 13/50: train loss p 0.0533 wss 0.0991 | val rel L2 pressure 17.10% wss 24.99% | 405+43 s | best
+epoch 14/50: train loss p 0.0514 wss 0.0961 | val rel L2 pressure 17.02% wss 24.88% | 405+43 s | best
+epoch 15/50: train loss p 0.0510 wss 0.0937 | val rel L2 pressure 16.81% wss 24.70% | 405+44 s | best
+epoch 16/50: train loss p 0.0494 wss 0.0921 | val rel L2 pressure 16.41% wss 24.38% | 405+44 s | best
+epoch 17/50: train loss p 0.0488 wss 0.0909 | val rel L2 pressure 16.36% wss 24.28% | 405+43 s | best
+epoch 18/50: train loss p 0.0480 wss 0.0896 | val rel L2 pressure 16.49% wss 24.38% | 405+44 s
+epoch 19/50: train loss p 0.0466 wss 0.0881 | val rel L2 pressure 15.92% wss 23.95% | 407+44 s | best
+epoch 20/50: train loss p 0.0462 wss 0.0867 | val rel L2 pressure 16.18% wss 23.91% | 412+46 s
+epoch 21/50: train loss p 0.0456 wss 0.0858 | val rel L2 pressure 15.96% wss 23.66% | 424+48 s | best
+epoch 22/50: train loss p 0.0442 wss 0.0844 | val rel L2 pressure 15.91% wss 23.64% | 460+52 s | best
+epoch 23/50: train loss p 0.0434 wss 0.0830 | val rel L2 pressure 15.67% wss 23.44% | 421+49 s | best
+epoch 24/50: train loss p 0.0427 wss 0.0826 | val rel L2 pressure 15.56% wss 23.40% | 469+52 s | best
+epoch 25/50: train loss p 0.0420 wss 0.0816 | val rel L2 pressure 15.38% wss 23.24% | 484+53 s | best
+epoch 26/50: train loss p 0.0410 wss 0.0802 | val rel L2 pressure 15.38% wss 23.17% | 477+52 s | best
+epoch 27/50: train loss p 0.0397 wss 0.0787 | val rel L2 pressure 15.19% wss 23.07% | 456+53 s | best
+epoch 28/50: train loss p 0.0399 wss 0.0778 | val rel L2 pressure 15.18% wss 23.00% | 478+53 s | best
+epoch 29/50: train loss p 0.0396 wss 0.0768 | val rel L2 pressure 15.18% wss 22.87% | 475+52 s | best
+epoch 30/50: train loss p 0.0384 wss 0.0758 | val rel L2 pressure 15.06% wss 22.84% | 465+51 s | best
+epoch 31/50: train loss p 0.0387 wss 0.0744 | val rel L2 pressure 15.09% wss 22.94% | 439+48 s
+epoch 32/50: train loss p 0.0363 wss 0.0730 | val rel L2 pressure 14.94% wss 22.72% | 439+54 s | best
+epoch 33/50: train loss p 0.0368 wss 0.0721 | val rel L2 pressure 14.88% wss 22.64% | 472+53 s | best
+epoch 34/50: train loss p 0.0351 wss 0.0707 | val rel L2 pressure 14.87% wss 22.67% | 479+55 s
+epoch 35/50: train loss p 0.0337 wss 0.0692 | val rel L2 pressure 14.87% wss 22.67% | 493+54 s
+epoch 36/50: train loss p 0.0345 wss 0.0686 | val rel L2 pressure 14.77% wss 22.57% | 487+51 s | best
+epoch 37/50: train loss p 0.0333 wss 0.0676 | val rel L2 pressure 14.73% wss 22.56% | 461+50 s | best
+epoch 38/50: train loss p 0.0326 wss 0.0661 | val rel L2 pressure 14.67% wss 22.49% | 472+48 s | best
+epoch 39/50: train loss p 0.0336 wss 0.0654 | val rel L2 pressure 14.65% wss 22.47% | 445+48 s | best
+epoch 40/50: train loss p 0.0332 wss 0.0646 | val rel L2 pressure 14.60% wss 22.42% | 440+48 s | best
+epoch 41/50: train loss p 0.0310 wss 0.0636 | val rel L2 pressure 14.61% wss 22.45% | 442+49 s
+epoch 42/50: train loss p 0.0309 wss 0.0631 | val rel L2 pressure 14.58% wss 22.42% | 452+49 s | best
+epoch 43/50: train loss p 0.0305 wss 0.0624 | val rel L2 pressure 14.57% wss 22.42% | 453+49 s
+epoch 44/50: train loss p 0.0310 wss 0.0621 | val rel L2 pressure 14.59% wss 22.44% | 451+50 s
+epoch 45/50: train loss p 0.0310 wss 0.0615 | val rel L2 pressure 14.57% wss 22.46% | 441+48 s
+epoch 46/50: train loss p 0.0299 wss 0.0611 | val rel L2 pressure 14.56% wss 22.45% | 444+49 s
+epoch 47/50: train loss p 0.0314 wss 0.0611 | val rel L2 pressure 14.55% wss 22.45% | 449+50 s
+epoch 48/50: train loss p 0.0296 wss 0.0607 | val rel L2 pressure 14.55% wss 22.41% | 451+50 s | best
+epoch 49/50: train loss p 0.0309 wss 0.0610 | val rel L2 pressure 14.55% wss 22.42% | 446+50 s
+epoch 50/50: train loss p 0.0293 wss 0.0608 | val rel L2 pressure 14.55% wss 22.43% | 448+49 s
+training finished

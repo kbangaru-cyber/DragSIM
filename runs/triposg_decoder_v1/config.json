@@ -1,0 +1,17 @@
+{
+  "dim": 512,
+  "heads": 8,
+  "token_layers": 8,
+  "query_layers": 2,
+  "freqs": 10,
+  "queries_per_car": 16384,
+  "cars_per_step": 8,
+  "lr": 0.0003,
+  "weight_decay": 0.05,
+  "clip": 1.0,
+  "warmup": 0.05,
+  "epochs": 50,
+  "val_cars": 100,
+  "workers": 8,
+  "seed": 0
+}
